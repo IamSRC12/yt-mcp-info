@@ -2,10 +2,239 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for YouTube Studio MCP, describing Google API and YouTube Data usage, Limited Use compliance, retention, and access revocation.">
   <title>Privacy Policy - YouTube Studio MCP</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --border: #dde3ea;
+      --text: #182026;
+      --muted: #4f5d6b;
+      --accent: #0b57d0;
+      --accent-hover: #0842a0;
+      --surface-subtle: #eef3fb;
+      --surface-border: #c7d7f3;
+      --shadow: 0 1px 3px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1419;
+        --card: #182028;
+        --border: #2b3642;
+        --text: #e6edf3;
+        --muted: #a8b3c0;
+        --accent: #7db4ff;
+        --accent-hover: #a6cbff;
+        --surface-subtle: #1d2a3a;
+        --surface-border: #2f4560;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.25rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.875rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .updated {
+      margin: 0 0 1.75rem;
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.125rem;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    .callout {
+      margin: 1.25rem 0;
+      padding: 1rem 1.25rem;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--surface-border);
+      border-radius: 8px;
+      font-size: 0.9375rem;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1rem 0.75rem;
+      }
+
+      .container {
+        padding: 1.5rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p>This application is used exclusively by its owner to manage their own YouTube channel via Google APIs. No third-party user data is collected, stored, or shared.</p>
+  <main class="container">
+    <nav aria-label="Breadcrumb">
+      <a class="back-link" href="index.html">&larr; Back to Home</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date &amp; last updated: <time datetime="2026-12-25">December 25, 2026</time></p>
+
+    <p>
+      This Privacy Policy explains how <strong>YouTube Studio MCP</strong> (&ldquo;the Application&rdquo;) accesses, uses, stores, and protects information obtained through Google APIs. The Application is a personal automation tool operated solely by its owner to manage their own authorized YouTube channels.
+    </p>
+
+    <h2>1. Information Accessed &amp; API Usage</h2>
+    <p>
+      When authorized via Google OAuth 2.0, the Application requests only the YouTube Data and YouTube API scopes needed to read and manage the authenticated user&rsquo;s authorized channels &mdash; for example, retrieving channel/video metadata and statistics, uploading or updating videos, managing playlists, and adjusting video metadata.
+    </p>
+    <ul>
+      <li>The Application only accesses YouTube resources belonging to the authenticated account that explicitly granted consent.</li>
+      <li>No unrelated Google account data (such as Gmail, Contacts, or Drive) is requested or accessed.</li>
+      <li>No data is collected from third-party visitors to this website.</li>
+    </ul>
+
+    <h2>2. Google API Services Limited Use</h2>
+    <div class="callout">
+      <p>
+        YouTube Studio MCP&rsquo;s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements.
+      </p>
+    </div>
+    <ul>
+      <li>Google API data is never sold to third parties.</li>
+      <li>Google API data is never used for serving advertisements or building advertising profiles.</li>
+      <li>Google API data is never transferred to third parties except as necessary to operate the owner&rsquo;s requested YouTube workflow or comply with applicable law.</li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>
+      OAuth credentials and tokens are stored locally in the owner&rsquo;s private runtime environment solely to maintain authorized API access. The Application does not operate a public database or retain third-party user records.
+    </p>
+    <p>
+      Locally cached API responses or tokens are retained only as long as needed for channel management workflows and may be deleted at any time by removing the local credential files and revoking OAuth access.
+    </p>
+
+    <h2>4. Revoking Access</h2>
+    <p>
+      You can revoke the Application&rsquo;s access to your Google account and YouTube channels at any time through your Google Account security settings:
+      <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.
+      Once access is revoked, existing OAuth tokens stop working immediately.
+    </p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>
+      Updates to this Privacy Policy will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For questions or privacy requests regarding YouTube Studio MCP, please reach out via the maintainer&rsquo;s GitHub profile:
+      <a href="https://github.com/IamSRC12" rel="noopener noreferrer">https://github.com/IamSRC12</a>.
+    </p>
+
+    <footer>
+      <span>YouTube Studio MCP</span>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="https://github.com/IamSRC12" rel="noopener noreferrer">GitHub Profile</a>
+      </nav>
+    </footer>
+  </main>
 </body>
 </html>
