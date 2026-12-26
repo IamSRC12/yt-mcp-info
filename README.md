@@ -5,6 +5,11 @@ Public GitHub Pages site hosting the application homepage and privacy policy for
 - **Live site:** https://iamsrc12.github.io/yt-mcp-info/
 - **Privacy Policy:** https://iamsrc12.github.io/yt-mcp-info/privacy.html
 
+
+## Preview
+
+![YouTube Studio MCP Info Page](assets/preview.png)
+
 ## Files
 
 - `index.html` — Application overview and links required for the Google OAuth consent screen.
